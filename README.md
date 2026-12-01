@@ -12,8 +12,6 @@ Custom [Cursor workspace](https://github.com/ZhenyaD/pm-ai-agents) I built to au
 - BA agent generating specs to Confluence/Jira, all following BABOK-inspired rules
 - Designer agent generating BPMN-style UI flows to Figma
 
-→ [github.com/ZhenyaD/pm-ai-agents](https://github.com/ZhenyaD/pm-ai-agents)
-
 ## Public PM work — GameDAO (Web3 Fundraising Protocol)
 
 Product Manager, May 2022 – Jan 2023:
@@ -21,9 +19,9 @@ Product Manager, May 2022 – Jan 2023:
 - Contributed to decentralized identity (KILT Protocol / SocialKYC integration), crowdfunding, DAO governance features.
 
 28+ user stories authored:
-- Frontend + Backend (React/Node): https://github.com/gamedaoco/gamedao-haiku/issues?q=author%3AEDzidziguri
-- Substrate blockchain pallets (Rust): https://github.com/gamedaoco/gamedao-protocol/issues?q=author%3AEDzidziguri
-- UX specifications: https://github.com/gamedaoco/gamedao-refinement/issues?q=author%3AEDzidziguri
+- [Frontend + Backend (React/Node)](https://github.com/gamedaoco/gamedao-haiku/issues?q=author%3AEDzidziguri)
+- [Substrate blockchain pallets (Rust)](https://github.com/gamedaoco/gamedao-protocol/issues?q=author%3AEDzidziguri)
+- [UX specifications](https://github.com/gamedaoco/gamedao-refinement/issues?q=author%3AEDzidziguri)
 
 ## Portfolio
 https://zhenyad.github.io/portfolio/
