@@ -8,7 +8,7 @@ Operating as an AI-native PM — using Claude, Cursor, and agentic workflows to 
 
 ## AI-native PM workflow
 
-Custom Cursor workspace I built to automate BA artifacts and UI flows: 
+Custom [Cursor workspace](https://github.com/ZhenyaD/pm-ai-agents) I built to automate BA artifacts and UI flows: 
 - BA agent generating specs to Confluence/Jira, all following BABOK-inspired rules
 - Designer agent generating BPMN-style UI flows to Figma
 
