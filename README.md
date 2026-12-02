@@ -2,7 +2,7 @@
 
 Product Manager with 3 years of PM experience backed by 10 years in Business Analysis. 
 
-Cross-industry: eCommerce, life-science, Web3, iGaming. 
+Cross-industry: eCommerce, life-science, Web3, iGaming, logistics. 
 
 Operating as an AI-native PM — using Claude, Cursor, and agentic workflows to accelerate delivery.
 
